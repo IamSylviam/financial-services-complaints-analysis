@@ -28,3 +28,27 @@ clear and interactive dashboards.
 - DAX
 
 **SQL Server:** Planned for the next stage of the project.
+
+## Business Problem
+
+Financial institutions receive complaints relating to a
+wide range of products and services.
+
+Understanding complaint volumes, outcomes, and resolution
+times is important for identifying patterns and comparing
+complaint handling across different financial sectors.
+
+This project examines these areas using aggregated
+financial services complaints data.
+
+## Project Objectives
+
+The analysis focuses on answering the following questions:
+
+1. How have complaint volumes changed over time?
+2. Which firm types record the highest complaint volumes?
+3. Which firm types have the most upheld complaints?
+4. How do upheld rates compare across firm types?
+5. Which firm types account for the highest redress payments?
+6. How quickly are complaints resolved across different firm types?
+7. How can these findings be communicated through dashboards?
