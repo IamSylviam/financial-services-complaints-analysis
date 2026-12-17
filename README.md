@@ -52,3 +52,48 @@ The analysis focuses on answering the following questions:
 5. Which firm types account for the highest redress payments?
 6. How quickly are complaints resolved across different firm types?
 7. How can these findings be communicated through dashboards?
+
+## Data Preparation and Cleaning
+
+Before starting the analysis, I reviewed the dataset
+to understand its structure, reporting periods, and
+the different complaint measures.
+
+The dataset was already fairly structured, so
+extensive cleaning was not required. My focus was
+on checking the data and preparing it for analysis.
+
+### Steps Taken
+
+1. **Data Exploration:** Reviewed the Firm Type and
+   Product Group sheets to understand the available
+   categories and complaint measures.
+
+2. **Data Types:** Checked that complaint volumes
+   and redress amounts were stored as numerical values.
+
+3. **Reporting Periods:** Extracted the year and
+   half-year from the Semester column to support
+   time-based analysis.
+
+4. **Data Transformation:** Used Power Query to
+   prepare the dataset for Power BI reporting.
+
+5. **Chronological Sorting:** Created a SemesterSort
+   column to ensure reporting periods appeared in
+   the correct order.
+
+6. **Metric Validation:** Reviewed the meaning of
+   different complaint measures before using them
+   in DAX calculations.
+
+### Key Learning
+
+One important lesson from this project was that
+understanding what a variable represents is just
+as important as calculating it.
+
+Rather than making assumptions about the data,
+I focused on understanding the available measures
+and checking that my calculations reflected
+the intended analysis.
