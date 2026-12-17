@@ -97,3 +97,91 @@ Rather than making assumptions about the data,
 I focused on understanding the available measures
 and checking that my calculations reflected
 the intended analysis.
+
+## Data Analysis and KPI Development
+
+After preparing the dataset, I used Power BI and DAX
+to calculate key complaints metrics and compare
+performance across financial firm types.
+
+The analysis focused on complaint volumes, upheld
+complaints, upheld rates, and redress payments.
+
+### Key Performance Indicators
+
+| KPI | Value |
+|---|---:|
+| Complaints Opened | 18.5M |
+| Complaints Upheld | 10.7M |
+| Upheld Rate | 57.7% |
+| Upheld Redress | Approximately £2.2bn |
+
+These values represent the combined reporting periods
+from 2021 H2 to 2026 H1.
+
+### DAX Measures
+
+I created DAX measures to calculate the main KPIs.
+
+**Total Complaints Opened**
+
+``` DAX
+Total Complaints Opened =
+CALCULATE(
+    SUM('Firm Type'[Volume]),
+    'Firm Type'[Variable type] = "Complaints opened"
+)
+```
+
+**Total Complaints Upheld**
+
+``` DAX
+Total Complaints Upheld =
+CALCULATE(
+    SUM('Firm Type'[Volume]),
+    'Firm Type'[Variable type] = "Complaints upheld"
+)
+```
+
+**Upheld Rate**
+
+``` DAX
+Upheld Rate =
+DIVIDE(
+    [Total Complaints Upheld],
+    [Total Complaints Opened]
+)
+```
+
+**Total Upheld Redress**
+
+``` DAX
+Total Upheld Redress =
+CALCULATE(
+    SUM('Firm Type'[Volume]),
+    'Firm Type'[Variable] =
+        "Total redress paid for upheld complaints"
+)
+```
+
+These measures allow the dashboard to update its
+calculations when users select different reporting
+periods or firm types.
+
+### KPI Validation
+
+To check the complaints-opened calculation, I
+created a separate validation table in Power BI.
+
+The table displayed complaints opened for each
+semester from 2021 H2 to 2026 H1.
+
+The total was **18,507,708**, matching the
+rounded **18.5M** displayed on the KPI card.
+
+This confirmed that the DAX measure and KPI card
+were producing consistent results.
+
+The analysis also included comparisons of complaint
+volumes, upheld rates, redress payments, and
+resolution timeliness across firm types.
