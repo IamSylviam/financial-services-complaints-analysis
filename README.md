@@ -133,6 +133,8 @@ CALCULATE(
 )
 ```
 
+**Explanation:** Calculates the total volume recorded under the Complaints Opened category
+
 **Total Complaints Upheld**
 
 ``` DAX
@@ -142,6 +144,8 @@ CALCULATE(
     'Firm Type'[Variable type] = "Complaints upheld"
 )
 ```
+
+**Explanation:** Calculates the total number of complaints recorded as upheld.
 
 **Upheld Rate**
 
@@ -153,6 +157,8 @@ DIVIDE(
 )
 ```
 
+**Explanation:** Calculates upheld complaints as a percentage of complaints opened.
+
 **Total Upheld Redress**
 
 ``` DAX
@@ -163,6 +169,8 @@ CALCULATE(
         "Total redress paid for upheld complaints"
 )
 ```
+
+**Explanation:** Calculates the total redress paid for upheld complaints.
 
 These measures allow the dashboard to update its
 calculations when users select different reporting
