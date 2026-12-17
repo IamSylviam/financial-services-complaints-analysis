@@ -193,3 +193,66 @@ were producing consistent results.
 The analysis also included comparisons of complaint
 volumes, upheld rates, redress payments, and
 resolution timeliness across firm types.
+
+## Dashboard Development and Visualisation
+
+I developed dashboards in Excel and Power BI to examine
+financial services complaints from different perspectives.
+
+### Excel Dashboard
+
+I used Excel to explore the data and build the first
+version of the dashboard.
+
+The dashboard includes:
+
+- PivotTables to summarise complaint figures.
+- PivotCharts to compare complaint volumes across firm types.
+- A line chart showing complaint trends by semester.
+- Upheld rate analysis.
+- Redress payment comparisons.
+- A 100% stacked chart showing resolution timeliness.
+
+The Excel dashboard helped me understand the data
+and determine which visualisations were most useful
+for communicating the findings.
+
+### Power BI Dashboard
+
+I then developed an interactive version of the
+dashboard using Power BI.
+
+The dashboard includes:
+
+- Four KPI cards.
+- Semester and firm type slicers.
+- Complaint trends by semester.
+- Complaints opened and upheld by firm type.
+- Upheld rate comparisons.
+- Redress payment analysis.
+- Complaint resolution timeliness.
+
+I used DAX to calculate key metrics and Power Query
+to prepare the data.
+
+One challenge was ensuring that the reporting periods
+appeared in chronological order.
+
+I resolved this by creating a SemesterSort column.
+
+I also organised the resolution categories using
+green, amber and red to make the different complaint
+resolution times easier to compare.
+
+### Dashboard Design
+
+I selected visualisations based on the questions
+I wanted to answer.
+
+- **Line chart:** To examine complaint volumes over time.
+- **Horizontal bar charts:** To compare different firm types.
+- **100% stacked bar chart:** To compare the proportion
+  of complaints resolved within different timeframes.
+
+The aim was to present the findings clearly without
+overcrowding the dashboards.
