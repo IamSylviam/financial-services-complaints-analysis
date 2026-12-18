@@ -326,3 +326,56 @@ visualisations to communicate the analysis.
 I used line charts to examine complaint trends,
 horizontal bar charts to compare firm types,
 and 100% stacked bar charts to examine complaint
+
+## Key Findings and Insights
+
+### 1. Complaint Volumes
+
+Across the reporting periods from 2021 H2 to
+2026 H1, approximately 18.5 million complaints
+were opened.
+
+Complaint volumes fluctuated across reporting
+periods rather than following a consistent
+upward or downward trend.
+
+### 2. Complaints by Firm Type
+
+Banks and building societies recorded the
+highest number of complaints opened.
+
+They also accounted for the largest volume
+of upheld complaints.
+
+This highlights the significant contribution
+of this firm category to overall complaint activity.
+
+### 3. Upheld Complaints
+
+Approximately 10.7 million complaints were
+recorded as upheld during the reporting periods.
+
+The ratio of upheld complaints to complaints
+opened was approximately 57.7%.
+
+Upheld rates varied across firm types,
+indicating differences in reported complaint
+outcomes.
+
+### 4. Redress Payments
+
+Total redress paid for upheld complaints
+was approximately £2.2 billion.
+
+Banks and building societies accounted for
+the largest share of these payments.
+
+### 5. Complaint Resolution Timeliness
+
+The analysis showed differences in complaint
+resolution times across financial firm types.
+
+The 100% stacked bar charts helped compare
+the proportions of complaints resolved within
+three days, between three days and eight weeks,
+and beyond eight weeks.
