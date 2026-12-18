@@ -237,7 +237,7 @@ It shows how users can filter financial complaints
 data by reporting period and firm type, and how
 the dashboard responds to these selections.
 
-[Watch Power BI Dashboard Demonstration](powerbi_dashboard_demo.mp4)
+https://github.com/user-attachments/assets/2dd541c6-353e-4e84-97d2-48c244900dd3
 
 The dashboard includes:
 
@@ -408,7 +408,7 @@ practical data analysis and visualisation skills.
 - **Power BI:** Developing interactive dashboards
   with slicers and visualisations.
 
-- **DAX:** Creating measures to calculate complaint
+- **DAX:** Creating measures to calculate complaints
   volumes, upheld rates and redress payments.
 
 - **Data Validation:** Checking calculations against
