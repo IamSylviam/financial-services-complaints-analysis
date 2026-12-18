@@ -226,7 +226,18 @@ for communicating the findings.
 ![Power BI Financial Complaints Dashboard](Screenshots/powerbi_dashboard.png)
 
 I then developed an interactive version of the
-dashboard using Power BI.
+dashboard using Power BI
+
+### Power BI Dashboard Demonstration
+
+The video below demonstrates the interactive
+features of my Power BI dashboard.
+
+It shows how users can filter financial complaints
+data by reporting period and firm type, and how
+the dashboard responds to these selections.
+
+[Watch Power BI Dashboard Demonstration](Videos/powerbi_dashboard_demo.mp4)
 
 The dashboard includes:
 
