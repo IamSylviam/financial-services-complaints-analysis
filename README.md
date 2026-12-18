@@ -111,15 +111,15 @@ complaints, upheld rates, and redress payments.
 
 ### Key Performance Indicators
 
+The analysis produced the following KPIs across
+the reporting periods 2021 H2 to 2026 H1.
+
 | KPI | Value |
 |---|---:|
 | Complaints Opened | 18.5M |
 | Complaints Upheld | 10.7M |
 | Upheld Rate | 57.7% |
 | Upheld Redress | Approximately £2.2bn |
-
-These values represent the combined reporting periods
-from 2021 H2 to 2026 H1.
 
 ### DAX Measures
 
