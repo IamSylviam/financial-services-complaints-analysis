@@ -17,6 +17,8 @@ clear and interactive dashboards.
 
 ### Project Information
 
+**Data Source:** Financial Conduct Authority (FCA)
+
 **Dataset:** FCA Aggregate Complaints Data
 
 **Reporting Period:** 2021 H2 – 2026 H1
