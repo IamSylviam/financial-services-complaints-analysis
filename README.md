@@ -262,3 +262,19 @@ I wanted to answer.
 
 The aim was to present the findings clearly without
 overcrowding the dashboards.
+
+### Excel and Power BI Dashboard Comparison
+
+The project involved developing dashboards using both
+Microsoft Excel and Power BI.
+
+Excel was used for the initial data exploration,
+analysis and dashboard development using PivotTables
+and PivotCharts.
+
+Power BI was subsequently used to develop an
+interactive dashboard using Power Query, DAX measures
+and slicers to filter reporting periods and firm types.
+
+Both dashboards analyse financial services complaints
+covering the reporting period 2021 H2 to 2026 H1.
