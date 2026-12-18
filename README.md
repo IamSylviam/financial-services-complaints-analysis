@@ -203,6 +203,8 @@ financial services complaints from different perspectives.
 
 ### Excel Dashboard
 
+![Excel Financial Complaints Dashboard](Screenshots/excel_dashboard.png)
+
 I used Excel to explore the data and build the first
 version of the dashboard.
 
@@ -220,6 +222,8 @@ and determine which visualisations were most useful
 for communicating the findings.
 
 ### Power BI Dashboard
+
+![Power BI Financial Complaints Dashboard](Screenshots/powerbi_dashboard.png)
 
 I then developed an interactive version of the
 dashboard using Power BI.
