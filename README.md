@@ -379,3 +379,52 @@ The 100% stacked bar charts helped compare
 the proportions of complaints resolved within
 three days, between three days and eight weeks,
 and beyond eight weeks.
+
+## Skills Demonstrated
+
+This project allowed me to develop and apply
+practical data analysis and visualisation skills.
+
+- **Data Exploration:** Understanding dataset
+  structures, variables and reporting periods.
+
+- **Microsoft Excel:** Using PivotTables, PivotCharts
+  and formulas to analyse financial complaints data.
+
+- **Power Query:** Preparing and transforming data
+  for analysis and reporting.
+
+- **Power BI:** Developing interactive dashboards
+  with slicers and visualisations.
+
+- **DAX:** Creating measures to calculate complaint
+  volumes, upheld rates and redress payments.
+
+- **Data Validation:** Checking calculations against
+  the underlying dataset to ensure consistency.
+
+- **Data Visualisation:** Selecting appropriate charts
+  to communicate trends and comparisons.
+
+- **Analytical Problem-Solving:** Resolving reporting
+  period sorting and calculation challenges.
+
+
+## Future Improvements
+
+The next stage of this project will focus on
+developing my SQL Server skills.
+
+I plan to:
+
+1. Import the FCA complaints dataset into SQL Server.
+2. Use SQL queries to explore and analyse complaint data.
+3. Apply filtering, grouping, and aggregation techniques.
+4. Compare SQL query results with the existing Excel
+   and Power BI analysis.
+5. Explore connecting SQL Server to Power BI for
+   further reporting and analysis.
+
+These improvements will allow me to expand the
+project while building additional practical
+data analytics skills.
