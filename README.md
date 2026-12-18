@@ -278,3 +278,51 @@ and slicers to filter reporting periods and firm types.
 
 Both dashboards analyse financial services complaints
 covering the reporting period 2021 H2 to 2026 H1.
+
+## Challenges and Solutions
+
+### 1. Understanding the Dataset
+
+One challenge was understanding the different
+complaint measures within the FCA dataset.
+
+Before developing the analysis, I reviewed the
+available variables to ensure that my calculations
+reflected the intended measures.
+
+This helped me avoid making assumptions about
+the data.
+
+### 2. Reporting Period Sorting
+
+When developing the Power BI dashboard, I needed
+to ensure that the reporting periods appeared
+in chronological order.
+
+I resolved this by creating a SemesterSort column,
+which allowed the semesters to be displayed
+correctly from 2021 H2 to 2026 H1.
+
+### 3. KPI Validation
+
+I wanted to ensure that the KPI calculations
+were consistent with the underlying data.
+
+To validate the complaints-opened measure,
+I created a separate table in Power BI showing
+complaint volumes by semester.
+
+The total of 18,507,708 matched the rounded
+18.5M displayed on the KPI card.
+
+This confirmed that the measure was producing
+consistent results.
+
+### 4. Dashboard Visualisation
+
+Another consideration was selecting suitable
+visualisations to communicate the analysis.
+
+I used line charts to examine complaint trends,
+horizontal bar charts to compare firm types,
+and 100% stacked bar charts to examine complaint
