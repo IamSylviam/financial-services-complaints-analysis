@@ -237,7 +237,7 @@ It shows how users can filter financial complaints
 data by reporting period and firm type, and how
 the dashboard responds to these selections.
 
-[Watch Power BI Dashboard Demonstration](Videos/powerbi_dashboard_demo.mp4)
+[Watch Power BI Dashboard Demonstration](powerbi_dashboard_demo.mp4)
 
 The dashboard includes:
 
