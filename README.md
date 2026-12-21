@@ -29,7 +29,7 @@ clear and interactive dashboards.
 - Power BI
 - DAX
 
-**SQL Server:** Planned for the next stage of the project.
+**SQL Server:** Planned for the next project stage.
 
 ## Business Problem
 
@@ -117,8 +117,9 @@ the reporting periods 2021 H2 to 2026 H1.
 | KPI | Value |
 |---|---:|
 | Complaints Opened | 18.5M |
+| Complaints Closed | 18.4M |
 | Complaints Upheld | 10.7M |
-| Upheld Rate | 57.7% |
+| Upheld Rate | 58.0% |
 | Upheld Redress | Approximately £2.2bn |
 
 ### DAX Measures
@@ -136,6 +137,16 @@ CALCULATE(
 ```
 
 **Explanation:** Calculates the total volume recorded under the Complaints Opened category
+
+``` DAX
+Total Complaints Closed =
+CALCULATE(
+    SUM('Firm Type'[Volume]),
+    'Firm Type'[Variable type] = "Complaints closed"
+)
+```
+
+**Explanation:** Calculates the total volume recorded under the Complaints Closed category
 
 **Total Complaints Upheld**
 
@@ -155,11 +166,13 @@ CALCULATE(
 Upheld Rate =
 DIVIDE(
     [Total Complaints Upheld],
-    [Total Complaints Opened]
+    [Total Complaints Closed]
 )
 ```
 
-**Explanation:** Calculates upheld complaints as a percentage of complaints opened.
+**Explanation:** Calculates upheld complaints as a percentage of complaints closed.
+This follows the FCA definition, which measures upheld complaints as a percentage 
+of complaints closed in the period.
 
 **Total Upheld Redress**
 
@@ -367,7 +380,7 @@ Approximately 10.7 million complaints were
 recorded as upheld during the reporting periods.
 
 The ratio of upheld complaints to complaints
-opened was approximately 57.7%.
+closed was approximately 58%.
 
 Upheld rates varied across firm types,
 indicating differences in reported complaint
