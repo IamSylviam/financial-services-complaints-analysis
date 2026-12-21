@@ -250,7 +250,7 @@ It shows how users can filter financial complaints
 data by reporting period and firm type, and how
 the dashboard responds to these selections.
 
-https://github.com/user-attachments/assets/2dd541c6-353e-4e84-97d2-48c244900dd3
+https://github.com/user-attachments/assets/2ceb844d-b37a-4fba-806b-ad70d4fdc670
 
 The dashboard includes:
 
