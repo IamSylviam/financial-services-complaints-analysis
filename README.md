@@ -254,7 +254,7 @@ https://github.com/user-attachments/assets/2ceb844d-b37a-4fba-806b-ad70d4fdc670
 
 The dashboard includes:
 
-- Four KPI cards.
+- Five KPI cards.
 - Semester and firm type slicers.
 - Complaint trends by semester.
 - Complaints opened and upheld by firm type.
