@@ -356,17 +356,7 @@ resolution times.
 
 ## Key Findings and Insights
 
-### 1. Complaint Volumes
-
-Across the reporting periods from 2021 H2 to
-2026 H1, approximately 18.5 million complaints
-were opened.
-
-Complaint volumes fluctuated across reporting
-periods rather than following a consistent
-upward or downward trend.
-
-### 2. Complaints by Firm Type
+### 1. Complaints by Firm Type
 
 Banks and building societies recorded the
 highest number of complaints opened.
@@ -384,7 +374,7 @@ share of complaints opened.
 This highlights the significant contribution
 of this firm category to overall complaint activity.
 
-### 3. Upheld Complaints
+### 2. Upheld Complaints
 
 Approximately 10.7 million complaints were
 recorded as upheld during the reporting periods.
@@ -405,7 +395,7 @@ However, the securities and futures rate is
 based on far fewer closed complaints, 
 so it should be interpreted with caution.
 
-### 4. Latest half-year change
+### 3. Latest half-year change
 
 Complaints opened rose from **1,741,337 in 2025 H2** 
 to **1,851,357 in 2026 H1**. 
@@ -423,7 +413,7 @@ was upheld, and total redress did not rise with volume.
 2025 H2 was the lowest-volume 
 half-year in the data.
 
-### 5. Complaint Resolution Timeliness
+### 4. Complaint Resolution Timeliness
 
 **1,109,852** complaints took more than eight 
 weeks to close. This was **6.0%** of the 
