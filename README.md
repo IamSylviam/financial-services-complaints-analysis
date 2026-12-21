@@ -272,7 +272,7 @@ I resolved this by creating a SemesterSort column.
 
 I also organised the resolution categories using
 green, amber and red to make the different complaint
-resolution times easier to compare.
+resolution times are easier to compare.
 
 ### Dashboard Design
 
@@ -349,7 +349,7 @@ visualisations to communicate the analysis.
 
 I used line charts to examine complaint trends,
 horizontal bar charts to compare firm types,
-and 100% stacked bar charts to examine complaint
+and 100% stacked bar charts to examine complaints
 
 ## Key Findings and Insights
 
@@ -439,7 +439,7 @@ This project allowed me to develop and apply
 practical data analysis and visualisation skills.
 
 - **Data Exploration:** Understanding dataset
-  structures, variables and reporting periods.
+  structures, variables, and reporting periods.
 
 - **Microsoft Excel:** Using PivotTables, PivotCharts
   and formulas to analyse financial complaints data.
@@ -462,6 +462,21 @@ practical data analysis and visualisation skills.
 - **Analytical Problem-Solving:** Resolving reporting
   period sorting and calculation challenges.
 
+## Limitations
+
+1. The totals are summed across ten half-years, 
+from 2021 H2 to 2026 H1, so they describe the 
+whole period rather than a single reporting period.
+2. Complaints upheld and complaints closed do not
+   line up perfectly period by period, because
+   a complaint opened in one period may close in a later period.
+   The upheld rate is therefore calculated as
+   complaints upheld divided by complaints
+   closed, following the FCA definition.
+3. Rates for firm types with small numbers
+   of closed complaints, such as securities and
+   futures, are based on much smaller bases
+   and should be interpreted more cautiously.
 
 ## Future Improvements
 
