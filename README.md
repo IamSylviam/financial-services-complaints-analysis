@@ -17,6 +17,8 @@ clear and interactive dashboards.
 
 ### Project Information
 
+[Download the Power BI dashboard](FCA-Complaints-Dashboard.pbix)
+
 **Data Source:** Financial Conduct Authority (FCA)
 
 **Dataset:** FCA Aggregate Complaints Data
