@@ -271,8 +271,8 @@ appeared in chronological order.
 I resolved this by creating a SemesterSort column.
 
 I also organised the resolution categories using
-green, amber and red to make the different complaint
-resolution times are easier to compare.
+green, amber and red to make the different
+complaint resolution times easier to compare.
 
 ### Dashboard Design
 
