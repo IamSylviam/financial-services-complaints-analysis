@@ -368,8 +368,15 @@ upward or downward trend.
 Banks and building societies recorded the
 highest number of complaints opened.
 
-They also accounted for the largest volume
-of upheld complaints.
+They accounted for **8,429,111** complaints opened,
+which was **45.5%** of the **18,507,708** complaints opened across all firm types.
+They also paid **£1,145,210,668** in upheld redress, 
+representing **51.2%** of the **£2,238,386,613** total. 
+
+Complaint outcomes in banks 
+and building societies drive the overall totals, 
+and their share of redress was higher than their 
+share of complaints opened.
 
 This highlights the significant contribution
 of this firm category to overall complaint activity.
@@ -382,27 +389,49 @@ recorded as upheld during the reporting periods.
 The ratio of upheld complaints to complaints
 closed was approximately 58%.
 
-Upheld rates varied across firm types,
-indicating differences in reported complaint
-outcomes.
+Life insurers had the highest upheld rate at **68.8%** 
+(546,103 complaints upheld from 793,925 closed).
 
-### 4. Redress Payments
+Securities and futures firms had the lowest upheld rate at **20.1%** 
+(2,337 upheld from 11,621 closed).
 
-Total redress paid for upheld complaints
-was approximately £2.2 billion.
+The gap between the highest and lowest rates
+was **48.7 percentage points**. The likelihood of having a 
+complaint upheld varied substantially by sector. 
+However, the securities and futures rate is 
+based on far fewer closed complaints, 
+so it should be interpreted with caution.
 
-Banks and building societies accounted for
-the largest share of these payments.
+### 4. Latest half-year change
+
+Complaints opened rose from **1,741,337 in 2025 H2** 
+to **1,851,357 in 2026 H1**. 
+This was an increase of **110,020 complaints**, or **6.3%**.
+
+Over the same period, the upheld rate fell 
+from **55.5%** to **54.7%**, a decrease 
+of **0.8 percentage points**. 
+Redress was broadly flat at **£205,167,780**, 
+compared with **£205,689,969** in 2025 H2.
+
+Complaint volumes rebounded in the latest half-year, 
+but a slightly smaller share of closed complaints
+was upheld, and total redress did not rise with volume. 
+2025 H2 was the lowest-volume 
+half-year in the data.
 
 ### 5. Complaint Resolution Timeliness
 
-The analysis showed differences in complaint
-resolution times across financial firm types.
+**1,109,852** complaints took more than eight 
+weeks to close. This was **6.0%** of the 
+**18,415,127** complaints closed across the period.
 
-The 100% stacked bar charts helped compare
-the proportions of complaints resolved within
-three days, between three days and eight weeks,
-and beyond eight weeks.
+Eight weeks is an important complaint-handling deadline. 
+Although most complaints were closed within eight weeks,
+about **1 in every 17** closed complaints 
+took longer, which can point to backlogs and
+increase the risk of customers taking their
+complaint to the Financial Ombudsman Service.
 
 ## Skills Demonstrated
 
