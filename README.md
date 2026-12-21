@@ -350,6 +350,7 @@ visualisations to communicate the analysis.
 I used line charts to examine complaint trends,
 horizontal bar charts to compare firm types,
 and 100% stacked bar charts to examine complaints
+resolution times.
 
 ## Key Findings and Insights
 
